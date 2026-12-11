@@ -1,0 +1,16 @@
+site_name: Blog with ThaiBui
+site_description: Personal blog, knowledge base and portfolio
+site_author: Thai Bui
+
+repo_url: https://github.com/buithaild/blog-with-thaibui
+repo_name: buithaild/blog-with-thaibui
+
+theme:
+  name: material
+  language: vi
+
+plugins:
+  - search
+
+nav:
+  - Trang chủ: index.md

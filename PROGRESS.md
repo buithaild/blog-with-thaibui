@@ -1,12 +1,12 @@
 # PROGRESS
 
-Kickoff: 2026-12-11. V1-001 and V1-002 completed.
+Kickoff: 2026-12-11. Lab 01 completed (V1-001 through V1-003).
 
 | Task | Lab | Title | Status | Evidence / blocker |
 |---|---|---|---|---|
 | V1-001 | Project Initialization & MkDocs Setup | Initialize repository | DONE | Git repository on `main`; kickoff documents and `.gitignore` verified; common credential-pattern scan passed; `origin` configured. |
 | V1-002 | Project Initialization & MkDocs Setup | Setup Python environment | DONE | Python 3.13.15 virtual environment active; MkDocs 1.6.1 and Material 9.8.2 pinned and installed; `pip check` passed; `.venv/` ignored. |
-| V1-003 | Project Initialization & MkDocs Setup | Initialize MkDocs | TODO | — |
+| V1-003 | Project Initialization & MkDocs Setup | Initialize MkDocs | DONE | Material configuration and homepage created; `mkdocs build --strict` passed; local `mkdocs serve` verified. |
 | V1-004 | Homepage, Navigation & UI Design | Create navigation | TODO | — |
 | V1-005 | Homepage, Navigation & UI Design | Design homepage | TODO | — |
 | V1-006 | Homepage, Navigation & UI Design | Responsive layout | TODO | — |
@@ -38,4 +38,4 @@ Kickoff: 2026-12-11. V1-001 and V1-002 completed.
 | V1-032 | Testing & Production Release | Verify rollback | TODO | — |
 | V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
 
-Next: V1-003. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
+Next: V1-004. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
