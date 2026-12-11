@@ -1,0 +1,41 @@
+# PROGRESS
+
+Kickoff: 2026-12-11. V1-001 repository initialization completed locally.
+
+| Task | Lab | Title | Status | Evidence / blocker |
+|---|---|---|---|---|
+| V1-001 | Project Initialization & MkDocs Setup | Initialize repository | DONE | Git repository on `main`; kickoff documents and `.gitignore` verified; common credential-pattern scan passed; `origin` configured. |
+| V1-002 | Project Initialization & MkDocs Setup | Setup Python environment | TODO | — |
+| V1-003 | Project Initialization & MkDocs Setup | Initialize MkDocs | TODO | — |
+| V1-004 | Homepage, Navigation & UI Design | Create navigation | TODO | — |
+| V1-005 | Homepage, Navigation & UI Design | Design homepage | TODO | — |
+| V1-006 | Homepage, Navigation & UI Design | Responsive layout | TODO | — |
+| V1-007 | Blog, Categories, Tags & Related Posts | Configure blog | TODO | — |
+| V1-008 | Blog, Categories, Tags & Related Posts | Configure tags and archives | TODO | — |
+| V1-009 | Blog, Categories, Tags & Related Posts | Implement related posts | TODO | — |
+| V1-010 | Dark Mode & Theme Customization | Configure theme | TODO | — |
+| V1-011 | Dark Mode & Theme Customization | Customize visual identity | TODO | — |
+| V1-012 | Giscus Comment Integration | Configure discussions | TODO | — |
+| V1-013 | Giscus Comment Integration | Synchronize theme | TODO | — |
+| V1-014 | Knowledge Base & Portfolio | Create knowledge base | TODO | — |
+| V1-015 | Knowledge Base & Portfolio | Create portfolio and contact | TODO | — |
+| V1-016 | Knowledge Base & Portfolio | Enable technical content | TODO | — |
+| V1-017 | Search, SEO, RSS & Sitemap | Validate search | TODO | — |
+| V1-018 | Search, SEO, RSS & Sitemap | Configure SEO and sitemap | TODO | — |
+| V1-019 | Search, SEO, RSS & Sitemap | Configure RSS | TODO | — |
+| V1-020 | S3 & CloudFront Deployment | Review cost and create private S3 | TODO | — |
+| V1-021 | S3 & CloudFront Deployment | Configure CloudFront and OAC | TODO | — |
+| V1-022 | S3 & CloudFront Deployment | Configure URL rewrite and cache | TODO | — |
+| V1-023 | Custom Domain, DNS & HTTPS | Register domain and configure DNS | TODO | — |
+| V1-024 | Custom Domain, DNS & HTTPS | Configure ACM and HTTPS | TODO | — |
+| V1-025 | GitHub Actions CI/CD & OIDC | Create CI workflow | TODO | — |
+| V1-026 | GitHub Actions CI/CD & OIDC | Configure OIDC role | TODO | — |
+| V1-027 | GitHub Actions CI/CD & OIDC | Automate deployment | TODO | — |
+| V1-028 | Security, Monitoring & Cost Control | Security review | TODO | — |
+| V1-029 | Security, Monitoring & Cost Control | Configure budgets and monitoring | TODO | — |
+| V1-030 | Security, Monitoring & Cost Control | Document operations | TODO | — |
+| V1-031 | Testing & Production Release | Run acceptance tests | TODO | — |
+| V1-032 | Testing & Production Release | Verify rollback | TODO | — |
+| V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
+
+Next: V1-002. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
