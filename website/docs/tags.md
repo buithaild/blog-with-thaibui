@@ -1,5 +1,5 @@
 # Tags
 
-Khám phá bài viết theo chủ đề.
+Khám phá bài viết theo chủ đề. Chọn một hashtag để xem các bài viết cùng tag.
 
-Danh sách tag sẽ được cấu hình trong Lab 03.
+<!-- material/tags -->

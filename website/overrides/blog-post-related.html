@@ -1,0 +1,37 @@
+{% extends "blog-post.html" %}
+
+{% block content %}
+  {{ super() }}
+
+  <section class="related-posts" aria-labelledby="related-posts-title">
+    <h2 id="related-posts-title">Bài viết liên quan</h2>
+    {% set related = namespace(items = []) %}
+    {% for candidate in page.parent.posts %}
+      {% set match = namespace(found = false) %}
+      {% if candidate.url != page.url %}
+        {% for tag in candidate.meta.tags | default([], true) %}
+          {% if tag in page.meta.tags | default([], true) %}
+            {% set match.found = true %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+      {% if match.found and related.items | length < 3 %}
+        {% set related.items = related.items + [candidate] %}
+      {% endif %}
+    {% endfor %}
+    {% if related.items %}
+      <div class="grid cards">
+        <ul>
+          {% for candidate in related.items %}
+            <li>
+              <p><strong><a href="{{ candidate.url | url }}">{{ candidate.title }}</a></strong></p>
+              <p>{{ candidate.meta.description }}</p>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% else %}
+      <p>Chưa có bài viết liên quan theo tag. Hãy khám phá <a href="{{ page.parent.url | url }}">tất cả bài viết</a>.</p>
+    {% endif %}
+  </section>
+{% endblock %}

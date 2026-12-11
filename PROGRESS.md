@@ -1,6 +1,6 @@
 # PROGRESS
 
-Kickoff: 2026-12-11. Labs 01–02 completed (V1-001 through V1-006).
+Kickoff: 2026-12-11. Labs 01–03 completed (V1-001 through V1-009).
 
 | Task | Lab | Title | Status | Evidence / blocker |
 |---|---|---|---|---|
@@ -10,9 +10,9 @@ Kickoff: 2026-12-11. Labs 01–02 completed (V1-001 through V1-006).
 | V1-004 | Homepage, Navigation & UI Design | Create navigation | DONE | Eight primary destinations configured; `mkdocs build --strict` passed; all eight local URLs returned HTTP 200. |
 | V1-005 | Homepage, Navigation & UI Design | Design homepage | DONE | Intro, topic cards and recent-post empty state added with Material components; `mkdocs build --strict` and generated homepage checks passed. |
 | V1-006 | Homepage, Navigation & UI Design | Responsive layout | DONE | Desktop 1440px and mobile 375px measured with no horizontal overflow; mobile actions and cards stay within x=16–359; `mkdocs build --strict` passed. |
-| V1-007 | Blog, Categories, Tags & Related Posts | Configure blog | TODO | — |
-| V1-008 | Blog, Categories, Tags & Related Posts | Configure tags and archives | TODO | — |
-| V1-009 | Blog, Categories, Tags & Related Posts | Implement related posts | TODO | — |
+| V1-007 | Blog, Categories, Tags & Related Posts | Configure blog | DONE | Blog Plugin configured; three posts with validated dates, categories and metadata generated in reverse chronological order; homepage links resolve; `mkdocs build --strict` passed. |
+| V1-008 | Blog, Categories, Tags & Related Posts | Configure tags and archives | DONE | Tags Plugin listing generated five clickable tags with the expected post mappings; monthly archive generated three posts newest-first; `mkdocs build --strict` passed. |
+| V1-009 | Blog, Categories, Tags & Related Posts | Implement related posts | DONE | Related articles use shared tags, exclude the current post and render a fallback for no matches; generated HTML validation and `mkdocs build --strict` passed. |
 | V1-010 | Dark Mode & Theme Customization | Configure theme | TODO | — |
 | V1-011 | Dark Mode & Theme Customization | Customize visual identity | TODO | — |
 | V1-012 | Giscus Comment Integration | Configure discussions | TODO | — |
@@ -38,4 +38,4 @@ Kickoff: 2026-12-11. Labs 01–02 completed (V1-001 through V1-006).
 | V1-032 | Testing & Production Release | Verify rollback | TODO | — |
 | V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
 
-Next: V1-007. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
+Next: V1-010. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.

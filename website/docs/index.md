@@ -35,9 +35,23 @@ Kỹ thuật, dữ liệu và hành trình xây dựng sản phẩm — được
 
 ## Bài viết mới
 
-Các bài viết đầu tiên đang được chuẩn bị. Trong thời gian chờ, bạn có thể ghé thăm
-[Blog](blog/index.md) để theo dõi nội dung sắp xuất bản hoặc xem ghi chú tại
-[Knowledge Base](knowledge-base/index.md).
+<div class="grid cards" markdown>
+
+-   **[Khởi động Personal Blog & Data Platform](blog/posts/khoi-dong-personal-blog-data-platform.md)**
+
+    Cách chia nhỏ lộ trình xây dựng blog thành các milestone có thể kiểm chứng.
+
+-   **[Thiết kế homepage tập trung vào nội dung](blog/posts/thiet-ke-homepage-tap-trung-noi-dung.md)**
+
+    Những quyết định giúp trang chủ rõ ràng, responsive và dễ mở rộng.
+
+-   **[Xây nền tảng blog với MkDocs Material](blog/posts/xay-nen-tang-blog-voi-mkdocs-material.md)**
+
+    Cách giữ nền tảng tĩnh gọn nhẹ, dễ bảo trì và có build nghiêm ngặt.
+
+</div>
+
+[Xem tất cả bài viết →](blog/index.md)
 
 ---
 
