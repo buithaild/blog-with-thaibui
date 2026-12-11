@@ -1,0 +1,25 @@
+.home-actions > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.home-actions .md-button {
+  margin: 0;
+  text-align: center;
+}
+
+@media screen and (max-width: 480px) {
+  .home-actions > p {
+    flex-direction: column;
+  }
+
+  .home-actions .md-button {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .md-typeset .grid.cards > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,15 +1,15 @@
 # PROGRESS
 
-Kickoff: 2026-12-11. Lab 01 completed (V1-001 through V1-003).
+Kickoff: 2026-12-11. Labs 01–02 completed (V1-001 through V1-006).
 
 | Task | Lab | Title | Status | Evidence / blocker |
 |---|---|---|---|---|
 | V1-001 | Project Initialization & MkDocs Setup | Initialize repository | DONE | Git repository on `main`; kickoff documents and `.gitignore` verified; common credential-pattern scan passed; `origin` configured. |
 | V1-002 | Project Initialization & MkDocs Setup | Setup Python environment | DONE | Python 3.13.15 virtual environment active; MkDocs 1.6.1 and Material 9.8.2 pinned and installed; `pip check` passed; `.venv/` ignored. |
 | V1-003 | Project Initialization & MkDocs Setup | Initialize MkDocs | DONE | Material configuration and homepage created; `mkdocs build --strict` passed; local `mkdocs serve` verified. |
-| V1-004 | Homepage, Navigation & UI Design | Create navigation | TODO | — |
-| V1-005 | Homepage, Navigation & UI Design | Design homepage | TODO | — |
-| V1-006 | Homepage, Navigation & UI Design | Responsive layout | TODO | — |
+| V1-004 | Homepage, Navigation & UI Design | Create navigation | DONE | Eight primary destinations configured; `mkdocs build --strict` passed; all eight local URLs returned HTTP 200. |
+| V1-005 | Homepage, Navigation & UI Design | Design homepage | DONE | Intro, topic cards and recent-post empty state added with Material components; `mkdocs build --strict` and generated homepage checks passed. |
+| V1-006 | Homepage, Navigation & UI Design | Responsive layout | DONE | Desktop 1440px and mobile 375px measured with no horizontal overflow; mobile actions and cards stay within x=16–359; `mkdocs build --strict` passed. |
 | V1-007 | Blog, Categories, Tags & Related Posts | Configure blog | TODO | — |
 | V1-008 | Blog, Categories, Tags & Related Posts | Configure tags and archives | TODO | — |
 | V1-009 | Blog, Categories, Tags & Related Posts | Implement related posts | TODO | — |
@@ -38,4 +38,4 @@ Kickoff: 2026-12-11. Lab 01 completed (V1-001 through V1-003).
 | V1-032 | Testing & Production Release | Verify rollback | TODO | — |
 | V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
 
-Next: V1-004. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
+Next: V1-007. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.

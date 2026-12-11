@@ -12,5 +12,19 @@ theme:
 plugins:
   - search
 
+markdown_extensions:
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
+
 nav:
-  - Trang chủ: index.md
+  - Home: index.md
+  - About: about.md
+  - Blog: blog/index.md
+  - Knowledge Base: knowledge-base/index.md
+  - Projects: projects/index.md
+  - Tags: tags.md
+  - Archives: archives.md
+  - Contact: contact.md
