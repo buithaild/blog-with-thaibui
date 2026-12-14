@@ -15,7 +15,7 @@ Kickoff: 2026-12-11. Labs 01–04 completed (V1-001 through V1-011).
 | V1-009 | Blog, Categories, Tags & Related Posts | Implement related posts | DONE | Related articles use shared tags, exclude the current post and render a fallback for no matches; generated HTML validation and `mkdocs build --strict` passed. |
 | V1-010 | Dark Mode & Theme Customization | Configure theme | DONE | Native three-state Material palette follows the OS preference by default; light/dark selection persists after reload and page navigation; desktop browser verification and `mkdocs build --strict` passed. |
 | V1-011 | Dark Mode & Theme Customization | Customize visual identity | DONE | Organized CSS variables customize colors, system typography, header, footer, cards, buttons and code blocks; WCAG contrast calculations, desktop light/dark review, mobile 375px review, `git diff --check` and `mkdocs build --strict` passed. |
-| V1-012 | Giscus Comment Integration | Configure discussions | TODO | — |
+| V1-012 | Giscus Comment Integration | Configure discussions | DONE | Public repository and GitHub Discussions verified; Giscus uses strict pathname mapping and renders once on blog detail pages only; comment, reply and reaction confirmed by the user; `mkdocs build --strict` passed. |
 | V1-013 | Giscus Comment Integration | Synchronize theme | TODO | — |
 | V1-014 | Knowledge Base & Portfolio | Create knowledge base | TODO | — |
 | V1-015 | Knowledge Base & Portfolio | Create portfolio and contact | TODO | — |
@@ -38,4 +38,4 @@ Kickoff: 2026-12-11. Labs 01–04 completed (V1-001 through V1-011).
 | V1-032 | Testing & Production Release | Verify rollback | TODO | — |
 | V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
 
-Next: V1-012. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
+Next: V1-013. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
