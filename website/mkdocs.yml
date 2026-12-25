@@ -33,6 +33,7 @@ theme:
         name: Sử dụng giao diện theo hệ thống
   features:
     - navigation.indexes
+    - content.code.copy
 
 plugins:
   - search
@@ -55,6 +56,12 @@ plugins:
 markdown_extensions:
   - attr_list
   - md_in_html
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 extra_css:
   - stylesheets/extra.css
@@ -67,7 +74,20 @@ nav:
   - About: about.md
   - Blog:
       - blog/index.md
-  - Knowledge Base: knowledge-base/index.md
+  - Knowledge Base:
+      - knowledge-base/index.md
+      - AWS & Cloud:
+          - knowledge-base/aws-cloud/index.md
+          - Shared Responsibility Model: knowledge-base/aws-cloud/shared-responsibility-model.md
+      - Data Engineering:
+          - knowledge-base/data-engineering/index.md
+          - Các lớp của data pipeline: knowledge-base/data-engineering/data-pipeline-layers.md
+      - Python & Programming:
+          - knowledge-base/python-programming/index.md
+          - Quản lý môi trường Python: knowledge-base/python-programming/python-environments.md
+      - DevOps & Infrastructure:
+          - knowledge-base/devops-infrastructure/index.md
+          - Quality gates trong CI: knowledge-base/devops-infrastructure/ci-quality-gates.md
   - Projects: projects/index.md
   - Tags: tags.md
   - Archives: archives.md

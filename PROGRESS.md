@@ -17,9 +17,9 @@ Kickoff: 2026-12-11. Labs 01–04 completed (V1-001 through V1-011).
 | V1-011 | Dark Mode & Theme Customization | Customize visual identity | DONE | Organized CSS variables customize colors, system typography, header, footer, cards, buttons and code blocks; WCAG contrast calculations, desktop light/dark review, mobile 375px review, `git diff --check` and `mkdocs build --strict` passed. |
 | V1-012 | Giscus Comment Integration | Configure discussions | DONE | Public repository and GitHub Discussions verified; Giscus uses strict pathname mapping and renders once on blog detail pages only; comment, reply and reaction confirmed by the user; `mkdocs build --strict` passed. |
 | V1-013 | Giscus Comment Integration | Synchronize theme | DONE | Giscus follows Material light/dark changes through `postMessage` without page reload or duplicate iframe/discussion; browser runtime verification, generated HTML checks, `git diff --check` and `mkdocs build --strict` passed. |
-| V1-014 | Knowledge Base & Portfolio | Create knowledge base | TODO | — |
-| V1-015 | Knowledge Base & Portfolio | Create portfolio and contact | TODO | — |
-| V1-016 | Knowledge Base & Portfolio | Enable technical content | TODO | — |
+| V1-014 | Knowledge Base & Portfolio | Create knowledge base | DONE | Knowledge Base landing page, four topic sections and four cross-linked technical notes added; strict build passed, all nine Knowledge Base URLs returned HTTP 200, and search index entries were verified. User accepted. |
+| V1-015 | Knowledge Base & Portfolio | Create portfolio and contact | DONE | Projects describes one project, its stack and architecture. About and Contact use existing public information. Strict build passed, all three pages returned HTTP 200, and six internal links were verified. User accepted. |
+| V1-016 | Knowledge Base & Portfolio | Enable technical content | DONE | Native TOC, syntax highlighting, code copy, annotations and Mermaid verified in Chrome. Diagram and code checked in light and dark at desktop and 375 px. Strict build and `git diff --check` passed. User accepted. |
 | V1-017 | Search, SEO, RSS & Sitemap | Validate search | TODO | — |
 | V1-018 | Search, SEO, RSS & Sitemap | Configure SEO and sitemap | TODO | — |
 | V1-019 | Search, SEO, RSS & Sitemap | Configure RSS | TODO | — |
@@ -38,4 +38,4 @@ Kickoff: 2026-12-11. Labs 01–04 completed (V1-001 through V1-011).
 | V1-032 | Testing & Production Release | Verify rollback | TODO | — |
 | V1-033 | Testing & Production Release | Release V1.0 | TODO | — |
 
-Next: V1-014. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
+Next: V1-017. Update status only with evidence. Status: TODO, IN_PROGRESS, BLOCKED, DONE.
